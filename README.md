@@ -1,14 +1,22 @@
-![Banner](assets/banner.svg)
+![Atharv Holkar - Full Stack MERN Developer](assets/banner.svg)
 
 <div align="center">
 
-## 💻 Frontend Developer | Problem Solver | Quick Learner
+# 👋 Hi, I'm Atharv Holkar
+
+### 💻 Full Stack MERN Developer | Problem Solver | Quick Learner
+
+<p>
+  <img src="https://img.shields.io/badge/Developer-MERN_Stack-00C853?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-India-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open_to_Learning-Yes-blue?style=flat-square" />
+</p>
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 Hi, I'm Atharv Holkar, a passionate Full-Stack MERN Developer from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
 
@@ -20,15 +28,21 @@ Currently, I am expanding my knowledge of Aptitude, Data Structures, and System 
 
 Outside of writing code, I enjoy exploring new technologies, experimenting with ideas, and continuously improving my development skills.
 
-<div align="center">
+---
 
 ## 🚀 Explore My Latest Portfolio
 
-<p align="center">
-  <a href="https://atharv-mu.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/_Visit_My_Portfolio-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Visit My Portfolio"/>
-  </a>
-</p>
+<div align="center">
+
+### ✨ Turning Ideas Into Digital Experiences
+
+<p>Discover my projects, technical skills, and development journey.</p>
+
+<a href="https://atharv-mu.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Portfolio"/>
+</a>
+
+### ↗ Take a look at my work!
 
 </div>
 
@@ -36,27 +50,21 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ## 🛠️ Tech Stacks
 
-<div align="left">
+<div align="center">
 
-### Frontend
+### 🎨 Frontend
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 
-<br />
-
-### Backend
+### ⚙️ Backend
 
 <img src="https://skillicons.dev/icons?i=nodejs,express" />
 
-<br />
-
-### Database
+### 🗄️ Database
 
 <img src="https://skillicons.dev/icons?i=mongodb" />
 
-<br />
-
-### Tools
+### 🔧 Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 
@@ -66,14 +74,14 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ## 💡 What I Build
 
-- **Frontend:** Modern websites.
-- **React:** Responsive React websites.
+- **Frontend:** Modern and interactive websites.
+- **React:** Responsive React applications.
 - **Backend:** Scalable backend systems and RESTful APIs.
-- **Authentication:** Authentication and authorization systems.
+- **Authentication:** Secure authentication and authorization systems.
 - **Database:** MongoDB-powered applications.
 - **UI/UX:** Responsive and user-friendly interfaces.
-- **Full Stack:** Complete MERN stack websites.
-- **Production:** Production-ready web applications.
+- **Full Stack:** Complete MERN stack applications.
+- **Production:** Maintainable and production-ready web applications.
 
 ---
 
@@ -89,13 +97,13 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ## 📚 Currently Learning
 
-<div align="left">
+<div align="center">
 
-<pre style="display: inline-block; text-align: left;">
-System Design    ███████████████░░░░░  75%
-Aptitude         ███████████████░░░░░  75%
-Data Structures  ███████████░░░░░░░░░  55%
-</pre>
+```text
+System Design     ███████████████░░░░░  75%
+Aptitude          ███████████████░░░░░  75%
+Data Structures   ███████████░░░░░░░░░  55%
+```
 
 </div>
 
@@ -103,22 +111,35 @@ Data Structures  ███████████░░░░░░░░░  5
 
 ## 🌐 Connect With Me
 
-<div align="left">
+<div align="center">
+
+### 🤝 Let's Connect and Build Something Amazing!
 
 <a href="https://github.com/Atharv-mu">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/atharvholkar/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
 <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
-
 <a href="mailto:atharvholkar78@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
+<br/>
+
+### ⭐ Thanks for visiting my profile!
+
+**Let's connect, collaborate, and create something impactful.**
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Designed with ❤️ by Atharv Holkar</sub>
 
 </div>
