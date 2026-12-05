@@ -38,14 +38,14 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ### ✨ Turning Ideas into MVPs
 
-<div align="left">
+<div align="center">
 
 <a href="https://atharv-mu.github.io/Portfolio/">
   <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Portfolio"/>
 </a>
 
 <br>
-
+<br>
 
 
 
