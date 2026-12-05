@@ -34,7 +34,7 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 <div align="center">
 
-### ✨ Turning Ideas Into Digital Experiences
+### ✨ Turning Ideas into MVPs
 
 <p>Discover my projects, technical skills, and development journey.</p>
 
