@@ -42,8 +42,10 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
   <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Portfolio"/>
 </a>
 
+<br>
 
-### 🛠️ Tech Stacks
+
+## 🛠️ Tech Stacks
 
 <div align="center">
 
