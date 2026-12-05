@@ -2,7 +2,6 @@
 
 <div align="center">
 
-## 👋 Hey, I'm Atharv Holkar
 
 ## 💻 Frontend Developer | Problem Solver 
 
