@@ -1,7 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Atharv Holkar - Full Stack MERN Developer"/>
+![Banner](assets/banner.svg)
 
 <div align="center">
-
 
 ## 💻 Frontend Developer | Problem Solver | Quick Learner
 
@@ -23,7 +22,7 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 <div align="center">
 
-## Explore My Latest Portfolio
+## 🚀 Explore My Latest Portfolio
 
 <p align="center">
   <a href="https://atharv-mu.github.io/Portfolio/">
@@ -35,7 +34,7 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ---
 
-## Tech Stacks
+## 🛠️ Tech Stacks
 
 <div align="left">
 
@@ -65,7 +64,7 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ---
 
-## What I Build
+## 💡 What I Build
 
 - **Frontend:** Modern websites.
 - **React:** Responsive React websites.
@@ -74,22 +73,21 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 - **Database:** MongoDB-powered applications.
 - **UI/UX:** Responsive and user-friendly interfaces.
 - **Full Stack:** Complete MERN stack websites.
-- **Production:** Production-ready web websites.
+- **Production:** Production-ready web applications.
 
-## Contribution Snake
+---
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/Atharv-mu/Atharv-mu/output/github-contribution-grid-snake.svg"
-  alt="GitHub Contribution Snake"
-/>
+<img src="https://raw.githubusercontent.com/Atharv-mu/Atharv-mu/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-## Currently Learning
+## 📚 Currently Learning
 
 <div align="left">
 
@@ -101,6 +99,8 @@ Data Structures  ███████████░░░░░░░░░  5
 
 </div>
 
+---
+
 ## 🌐 Connect With Me
 
 <div align="left">
@@ -108,9 +108,15 @@ Data Structures  ███████████░░░░░░░░░  5
 <a href="https://github.com/Atharv-mu">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/atharvholkar/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
 <a href="mailto:atharvholkar78@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
