@@ -128,12 +128,5 @@ Data Structures   ███████████░░░░░░░░░  
 
 <br/>
 
-### ⭐ Thanks for visiting my profile!
-
-**Let's connect, collaborate, and create something impactful.**
-
-</div>
-
----
 
 
