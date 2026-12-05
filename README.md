@@ -4,7 +4,7 @@
 
 ## 👋 Hey, I'm Atharv Holkar
 
-## 💻 Frontend Developer | Problem Solver
+## 💻 Frontend Developer | Problem Solver 
 
 </div>
 
@@ -68,14 +68,14 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ## What I Build
 
-- **Frontend:** Modern websites and web applications
-- **React:** Responsive React applications
+- **Frontend:** Modern website
+- **React:** Responsive React websites
 - **Backend:** Scalable backend systems and RESTful APIs
 - **Authentication:** Authentication and authorization systems
 - **Database:** MongoDB-powered applications
 - **UI/UX:** Responsive and user-friendly interfaces
-- **Full Stack:** Complete MERN stack applications
-- **Production:** Production-ready web applications
+- **Full Stack:** Complete MERN stack websites
+- **Production:** Production-ready web websites
 
 ## Contribution Snake
 
