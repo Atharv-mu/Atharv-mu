@@ -68,14 +68,14 @@ Outside of writing code, I enjoy exploring new technologies, experimenting with 
 
 ## What I Build
 
-- **Frontend:** Modern website
-- **React:** Responsive React websites
+- **Frontend:** Modern websites.
+- **React:** Responsive React websites.
 - **Backend:** Scalable backend systems and RESTful APIs
-- **Authentication:** Authentication and authorization systems
-- **Database:** MongoDB-powered applications
-- **UI/UX:** Responsive and user-friendly interfaces
-- **Full Stack:** Complete MERN stack websites
-- **Production:** Production-ready web websites
+- **Authentication:** Authentication and authorization systems.
+- **Database:** MongoDB-powered applications.
+- **UI/UX:** Responsive and user-friendly interfaces.
+- **Full Stack:** Complete MERN stack websites.
+- **Production:** Production-ready web websites.
 
 ## Contribution Snake
 
