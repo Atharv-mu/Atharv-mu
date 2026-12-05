@@ -138,8 +138,4 @@ Data Structures   ███████████░░░░░░░░░  
 
 ---
 
-<div align="center">
 
-<sub>Designed with ❤️ by Atharv Holkar</sub>
-
-</div>
