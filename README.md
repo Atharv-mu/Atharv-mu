@@ -3,7 +3,7 @@
 <div align="center">
 
 
-## 💻 Frontend Developer | Problem Solver 
+## 💻 Frontend Developer | Problem Solver | Quick Learner
 
 </div>
 
