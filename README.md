@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+
   <title id="title">GitHub profile banner</title>
   <desc id="desc">Minimal dark developer banner with a concise student introduction and a clean code editor motif.</desc>
   <defs>
