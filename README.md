@@ -18,7 +18,7 @@ I work primarily with JavaScript, React.js, Node.js, Express.js, and MongoDB, ac
 
 I'm a problem solver who believes good development is not just about writing code, but also about choosing the right approach, understanding the problem, and creating solutions that are simple, efficient, and maintainable.
 
-## 🚀 Projects
+## 💻 Projects
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
