@@ -44,6 +44,4 @@ I'm a problem solver who believes good development is not just about writing cod
 
 <div align="center">
 
-⭐ Thanks for stopping by!
-
 </div>
