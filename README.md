@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/Developer-MERN_Stack-00C853?style=flat-square" alt="MERN Stack" />
 <img src="https://img.shields.io/badge/Location-Indore,_India-orange?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/Open_to_Learning-Yes-blue?style=flat-square" alt="Open to learning" />
+<img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open to learning" />
 
 </div>
 
