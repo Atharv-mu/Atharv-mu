@@ -12,7 +12,7 @@
 
 ## 👋 Hi, I'm Atharv Holkar
 
-I'm a Full-Stack MERN Developer from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
+I'm a FULL STACK MERN DEVELOPER from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
 
 I work primarily with JavaScript, React.js, Node.js, Express.js, and MongoDB, across both frontend and backend. From designing clean user interfaces to building RESTful APIs and managing databases, I like understanding the complete development process.
 
