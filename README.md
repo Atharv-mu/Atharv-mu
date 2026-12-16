@@ -1,18 +1,18 @@
-<div align="center">
+ <div align="center">
 
-<img src="./github-banner.svg" alt="Building for the web.FULL STACK MERN DEVELOPER. Projects: Kumbh Rakshak, Krishihal, SparshVaani, Nirvanova, StaffSync, Distraction Removal" width="100%" />
+<img src="./github-banner.svg" alt="Building for the web. FULL STACK MERN DEVELOPER. Projects: Kumbh Rakshak, Krishihal, SparshVaani, Nirvanova, StaffSync, Distraction Removal" width="100%" />
 
 <br />
 
 <img src="https://img.shields.io/badge/DEVELOPER-MERN_STACK-00C853?style=flat-square" alt="MERN STACK" />
 <img src="https://img.shields.io/badge/Location-Indore,_India-orange?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open to learning" />
+<img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open to collaboration" />
 
 </div>
 
 ## 👋 Hi, I'm Atharv Holkar
 
-I'm a FULL STACK MERN DEVELOPER from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
+I'm a **FULL STACK MERN DEVELOPER** from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
 
 I work primarily with JavaScript, React.js, Node.js, Express.js, and MongoDB, across both frontend and backend. From designing clean user interfaces to building RESTful APIs and managing databases, I like understanding the complete development process.
 
