@@ -1,8 +1,8 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
 
-  <title id="t">Software for real-world problems, FULL-STACK MERN DEVELOPER </title>
-  <desc id="d">A MERN stack hub connected to six projects, each solving a real-world problem: Nirvanova (tourism), Krishihal (fair farm prices), SparshVaani (accessibility), StaffSync (HR operations), Kumbh Rakshak (crowd safety) and Distraction Removal (deep focus).</desc>
+  <title id="t">Software for real-world problems | FULL STACK MERN DEVELOPER</title>
+  <desc id="d">FULL STACK MERN DEVELOPER from Indore, India. A MERN stack hub connected to six projects: Nirvanova, Krishihal, SparshVaani, StaffSync, Kumbh Rakshak and Distraction Removal.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -82,7 +82,7 @@
 
   <rect x="0.5" y="0.5" width="1279" height="419" rx="23.5" fill="none" stroke="#1F3A55"/>
 
-  <!-- Left: Message -->
+  <!-- LEFT: MAIN MESSAGE -->
 
   <text x="78" y="132" class="sans" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#EAF1F8">Software for</text>
   <text x="78" y="198" class="sans" font-size="62" font-weight="800" letter-spacing="-1.5" fill="#EAF1F8">real-world</text>
@@ -90,10 +90,13 @@
 
   <rect x="80" y="288" width="64" height="4" rx="2" fill="url(#strip)"/>
 
-  <text x="80" y="332" class="sans" font-size="24" font-weight="600" fill="#FFB84D">Full Stack MERN Developer</text>
+  <!-- UPDATED DEVELOPER TITLE -->
+
+  <text x="80" y="332" class="sans" font-size="23" font-weight="800" letter-spacing="0.2" fill="#FFB84D">FULL STACK MERN DEVELOPER</text>
+
   <text x="80" y="362" class="sans" font-size="17" fill="#9FB3C8">Indore, India · Open for Collaboration</text>
 
-  <!-- Right: Project Constellation -->
+  <!-- RIGHT: PROJECT CONSTELLATION -->
 
   <ellipse cx="890" cy="210" rx="250" ry="140" fill="none" stroke="#3B5B7A" stroke-opacity="0.6" stroke-dasharray="4 8"/>
 
@@ -106,14 +109,14 @@
     <line class="flow" style="animation-delay:-1.25s" x1="890" y1="210" x2="765.0" y2="331.2" stroke="#4FD1C5" stroke-opacity="0.75"/>
   </g>
 
-  <!-- MERN Hub -->
+  <!-- MERN HUB -->
 
   <circle class="pulse" cx="890" cy="210" r="38" fill="none" stroke="#4FD1C5" stroke-width="2"/>
   <circle cx="890" cy="210" r="38" fill="#0F2236" stroke="#4FD1C5" stroke-width="2"/>
 
   <text x="890" y="216" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#4FD1C5">MERN</text>
 
-  <!-- Project 1: Nirvanova -->
+  <!-- PROJECT 1: NIRVANOVA -->
 
   <g>
     <rect x="548.0" y="184.0" width="184" height="52" rx="14" fill="#14263A" stroke="#FFB84D" stroke-opacity="0.55"/>
@@ -122,7 +125,7 @@
     <text x="580.0" y="226.0" class="sans" font-size="12" fill="#9FB3C8">Tourism</text>
   </g>
 
-  <!-- Project 2: Krishihal -->
+  <!-- PROJECT 2: KRISHIHAL -->
 
   <g>
     <rect x="673.0" y="62.8" width="184" height="52" rx="14" fill="#14263A" stroke="#4FD1C5" stroke-opacity="0.55"/>
@@ -131,7 +134,7 @@
     <text x="705.0" y="104.8" class="sans" font-size="12" fill="#9FB3C8">Fair farm prices</text>
   </g>
 
-  <!-- Project 3: SparshVaani -->
+  <!-- PROJECT 3: SPARSHVAANI -->
 
   <g>
     <rect x="923.0" y="62.8" width="184" height="52" rx="14" fill="#14263A" stroke="#FFB84D" stroke-opacity="0.55"/>
@@ -140,7 +143,7 @@
     <text x="955.0" y="104.8" class="sans" font-size="12" fill="#9FB3C8">Accessibility</text>
   </g>
 
-  <!-- Project 4: StaffSync -->
+  <!-- PROJECT 4: STAFFSYNC -->
 
   <g>
     <rect x="1048.0" y="184.0" width="184" height="52" rx="14" fill="#14263A" stroke="#4FD1C5" stroke-opacity="0.55"/>
@@ -149,7 +152,7 @@
     <text x="1080.0" y="226.0" class="sans" font-size="12" fill="#9FB3C8">HR operations</text>
   </g>
 
-  <!-- Project 5: Kumbh Rakshak -->
+  <!-- PROJECT 5: KUMBH RAKSHAK -->
 
   <g>
     <rect x="923.0" y="305.2" width="184" height="52" rx="14" fill="#14263A" stroke="#FFB84D" stroke-opacity="0.55"/>
@@ -158,7 +161,7 @@
     <text x="955.0" y="347.2" class="sans" font-size="12" fill="#9FB3C8">Crowd safety</text>
   </g>
 
-  <!-- Project 6: Distraction Removal -->
+  <!-- PROJECT 6: DISTRACTION REMOVAL -->
 
   <g>
     <rect x="673.0" y="305.2" width="184" height="52" rx="14" fill="#14263A" stroke="#4FD1C5" stroke-opacity="0.55"/>
