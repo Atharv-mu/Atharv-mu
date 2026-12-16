@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./github-banner.svg" alt="Building for the web. Full Stack MERN Developer. Projects: Kumbh Rakshak, Krishihal, SparshVaani, Nirvanova, StaffSync, Distraction Removal" width="100%" />
+<img src="./github-banner.svg" alt="Building for the web. FULL STACK MERN DEVELOPER . Projects: Kumbh Rakshak, Krishihal, SparshVaani, Nirvanova, StaffSync, Distraction Removal" width="100%" />
 
 <br />
 
