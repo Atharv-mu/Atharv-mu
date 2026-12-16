@@ -91,7 +91,7 @@
   <rect x="80" y="288" width="64" height="4" rx="2" fill="url(#strip)"/>
 
   <text x="80" y="332" class="sans" font-size="24" font-weight="600" fill="#FFB84D">Full Stack MERN Developer</text>
-  <text x="80" y="362" class="sans" font-size="17" fill="#9FB3C8">Indore, India · Open to learning</text>
+  <text x="80" y="362" class="sans" font-size="17" fill="#9FB3C8">Indore, India · Open for Collaboration</text>
 
   <!-- Right: Project Constellation -->
 
