@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./github-banner.svg" alt="FULL STACK MERN DEVELOPER - Atharv Holkar" width="100%" />
+<img src="./github-banner.svg" alt="Aspring Data Scientist - Atharv Holkar" width="100%" />
 
 <br/>
 
