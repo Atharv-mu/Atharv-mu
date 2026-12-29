@@ -11,13 +11,13 @@
 </div>
 
 ## 👋 Hi, I'm Atharv Holkar
+I'm an **Aspiring Data Scientist from India** with a passion for working with data, solving problems, and turning information into meaningful insights.
 
-I'm a **Aspiring Data Scientist** from India. I enjoy building modern, responsive, and scalable web applications that solve real-world problems.
+I'm interested in **Data Science, Data Analytics, and Machine Learning**, and enjoy exploring data, identifying patterns, and understanding how data can be used to solve real-world problems and support better decision-making.
 
-I work primarily with JavaScript, React.js, Node.js, Express.js, and MongoDB, across both frontend and backend. From designing clean user interfaces to building RESTful APIs and managing databases, I like understanding the complete development process.
+Alongside my interest in data science, I have experience in frontend development using **React 18, HTML, CSS, and JavaScript**. I'm also familiar with deploying web applications using **Netlify and Render**.
 
-I'm a problem solver who believes good development is not just about writing code, but also about choosing the right approach, understanding the problem, and creating solutions that are simple, efficient, and maintainable.
-
+I believe in continuous learning, practical problem-solving, and building solutions that make a difference. My goal is to combine my technical skills and analytical thinking to grow as a Data Scientist and create impactful, data-driven solutions.
 ---
 
 ## 💻 My Projects
