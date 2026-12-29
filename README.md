@@ -17,6 +17,8 @@ I'm interested in **Data Science, Data Analytics, and Machine Learning**, and en
 
 Alongside my interest in data science, I have experience in frontend development using **React 18, HTML, CSS, and JavaScript**. I'm also familiar with deploying web applications using **Netlify and Render**.
 
+I believe in continuous learning, practical problem-solving, and building solutions that make a difference. My goal is to combine my technical skills and analytical thinking to grow as a Data Scientist and create impactful, data-driven solutions.
+
 ---
 
 ## 💻 My Projects
