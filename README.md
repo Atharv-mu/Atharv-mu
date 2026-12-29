@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-MERN-00C853?style=flat-square" alt="FULL STACK MERN DEVELOPER" />
+<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-MERN-00C853?style=flat-square" alt="Aspiring Data Scientist" />
 <img src="https://img.shields.io/badge/Location-Indore,_India-orange?style=flat-square" alt="Location" />
 <img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open for Collaboration" />
 
