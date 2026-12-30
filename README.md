@@ -15,7 +15,7 @@ I'm an **Aspiring Data Scientist from India** with a passion for working with da
 
 I'm interested in **Data Science, Data Analytics, and Machine Learning**, and enjoy exploring data, identifying patterns, and understanding how data can be used to solve real-world problems and support better decision-making.
 
-Alongside my interest in data science, I have experience in frontend development using **React 18, HTML, CSS, and JavaScript**. I'm also familiar with deploying web applications using **Netlify and Render**.
+Alongside my interest in data science, I have knowledge in Frontend development using **React 18, HTML, CSS, and JavaScript**. I'm also familiar with deploying web applications using **Netlify and Render**.
 
 I believe in continuous learning, practical problem-solving, and building solutions that make a difference. My goal is to combine my technical skills and analytical thinking to grow as a Data Scientist and create impactful, data-driven solutions.
 
