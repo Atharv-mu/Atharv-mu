@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Atharv Holkar
-
 <div align="center">
 
 <img src="./github-banner.svg" alt="Aspiring Data Scientist - Atharv Holkar" width="100%" />
@@ -11,6 +9,8 @@
 <img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open for Collaboration" />
 
 </div>
+
+# 👋 Hi, I'm Atharv Holkar
 
 ## 🚀 About Me
 
@@ -50,19 +50,61 @@ I believe that learning by building is one of the best ways to grow. My goal is 
 
 ## 🤖 Vibe Coding Projects
 
-Apart from traditional development, I've also explored **Vibe Coding**, experimenting with AI-assisted tools and workflows to transform ideas into working applications.
+Apart from traditional development, I've also explored **Vibe Coding**, using AI-assisted development to transform creative ideas into functional applications.
 
-I've built **2 projects using the Vibe Coding approach**, focusing on creativity, rapid development, experimentation, and turning concepts into practical digital experiences.
+I've built **2 projects using the Vibe Coding approach**, experimenting with rapid prototyping, UI/UX design, AI-powered workflows, and creative problem-solving.
 
-These projects helped me explore a different way of developing software, where AI assistance, clear ideas, iterative improvements, and human creativity come together.
+<div align="center">
 
-**What I explored through Vibe Coding:**
+<table>
+<tr>
+<td width="40%" align="center">
 
-- ⚡ Rapid application prototyping.
-- 🤖 AI-assisted development workflows.
-- 💡 Turning ideas into functional applications.
-- 🎨 Experimenting with UI/UX and application design.
-- 🔧 Testing, refining, and improving generated solutions.
+<img src="./vibe-project-1.png" alt="Vibe Coding Project 1" width="100%" />
+
+</td>
+<td width="60%" align="left">
+
+### 🚀 Vibe Project 1
+
+**AI-Powered Application**
+
+A creative project developed using AI-assisted coding, focusing on turning an idea into a functional digital experience.
+
+- AI-assisted development
+- Modern UI/UX
+- Rapid prototyping
+
+[Live Demo](#) · [GitHub](#)
+
+</td>
+</tr>
+
+<tr>
+<td width="40%" align="center">
+
+<img src="./vibe-project-2.png" alt="Vibe Coding Project 2" width="100%" />
+
+</td>
+<td width="60%" align="left">
+
+### 💡 Vibe Project 2
+
+**Innovative Web Application**
+
+Another experimental project where I explored AI-powered development and transformed concepts into a working web application.
+
+- AI-powered workflows
+- Creative problem-solving
+- Application development
+
+[Live Demo](#) · [GitHub](#)
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
