@@ -4,7 +4,7 @@
 
 # Hi, I'm Atharv Holkar 👋
 
-**Aspiring Data Scientist · Frontend Developer · Indore, India**
+**Aspiring Data Scientist · Indore, India**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00C853&center=true&vCenter=true&width=520&lines=import+curiosity;Learning+from+data...;Building+for+real-world+problems" alt="Import curiosity. Learning from data. Building for real-world problems." />
 
@@ -16,43 +16,66 @@
 
 ---
 
-## `In [1]:` Who am I?
+## 🚀 About Me
 
-```python
-atharv = {
-    "role":      "Aspiring Data Scientist",
-    "base":      "Indore, India",
-    "interests": ["Data Science", "Data Analytics", "Machine Learning", "AI"],
-    "builds":    ["React", "JavaScript", "HTML", "CSS"],
-    "learning":  ["Python", "Data Analytics", "Machine Learning"],
-    "open_to":   ["Collaborations", "Hackathons", "Development opportunities"],
-}
-```
+I'm an aspiring Data Scientist who learns by **building**. I care about finding patterns in data.
 
-## `In [2]:` How do I work?
-
-```mermaid
-flowchart LR
-    A[🔍 Spot a real problem] --> B[📊 Understand it] --> C[🛠️ Build] --> D[🚀 Deploy] --> E[🔁 Learn and improve]
-    E --> A
-```
+- 🔭 **Exploring:** Data Science and AI
+- 🌱 **Learning:** Python, Data Analytics and Machine Learning
+- 🤝 **Open to:** Collaborations, hackathons and development opportunities
 
 ---
 
-## `In [3]:` What have I built?
+## 💻 Featured Projects
 
-| Project | What it does | Built with | Links |
-|---|---|---|---|
-| **🛡️ Kumbh Rakshak** | AI-assisted concept for crowd safety, early risk detection, and medical emergency coordination at large pilgrimages | Hackathon MVP | [Live](https://atharv-mu.github.io/Kumbh-Rakshak/) · [Code](https://github.com/Atharv-mu/Kumbh-Rakshak) |
-| **🌾 Krishihal** | Connects farmers directly with buyers so prices reflect real market demand | HTML, Tailwind CSS, JavaScript | [Live](https://krishihal.netlify.app/) · [Code](https://github.com/Atharv-mu/KRISHIHAL) |
-| **🤟 SparshVaani** | Accessibility app with visual learning, speech assistance, live captions, and sign-language practice | Web app | [Live](https://sparshvaani.onrender.com/) · [Code](https://github.com/Atharv-mu/SparshVaani) |
-| **🧭 Nirvanova** | Futuristic Indian tourism platform focused on smart, safe travel | HTML, CSS, JavaScript | [Live](https://nirvanova1.netlify.app/) · [Code](https://github.com/Atharv-mu/Nirvanova) |
-| **👥 StaffSync** | HR management with role-based access, attendance, leave requests, and JWT authentication | React, Node.js, Express, MongoDB | [Code](https://github.com/Atharv-mu/StaffSync) |
-| **⏱️ Distraction Removal** | Focus timer built around short, structured study sessions | Node.js, HTML, JavaScript | [Live](https://distraction-removal.onrender.com/) · [Code](https://github.com/Atharv-mu/Distraction-removal) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🛡️ Kumbh Rakshak</h3>
+<p>AI-assisted concept for crowd safety, early risk detection and medical emergency coordination at large pilgrimages.</p>
+<p><code>Hackathon MVP</code></p>
+<a href="https://atharv-mu.github.io/Kumbh-Rakshak/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge" alt="Kumbh Rakshak live demo" /></a> <a href="https://github.com/Atharv-mu/Kumbh-Rakshak"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Kumbh Rakshak code" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>🌾 Krishihal</h3>
+<p>Connects farmers directly with buyers so prices reflect real market demand.</p>
+<p><code>HTML · Tailwind CSS · JavaScript</code></p>
+<a href="https://krishihal.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge" alt="Krishihal live demo" /></a> <a href="https://github.com/Atharv-mu/KRISHIHAL"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Krishihal code" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤟 SparshVaani</h3>
+<p>Accessibility app with visual learning, speech assistance, live captions and sign-language practice.</p>
+<p><code>Web App</code></p>
+<a href="https://sparshvaani.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge" alt="SparshVaani live demo" /></a> <a href="https://github.com/Atharv-mu/SparshVaani"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="SparshVaani code" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>🧭 Nirvanova</h3>
+<p>Futuristic Indian tourism platform focused on smart, safe travel.</p>
+<p><code>HTML · CSS · JavaScript</code></p>
+<a href="https://nirvanova1.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge" alt="Nirvanova live demo" /></a> <a href="https://github.com/Atharv-mu/Nirvanova"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nirvanova code" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>👥 StaffSync</h3>
+<p>HR management with role-based access, attendance, leave requests and JWT authentication.</p>
+<p><code>React · Node.js · Express · MongoDB</code></p>
+<a href="https://github.com/Atharv-mu/StaffSync"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="StaffSync code" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>⏱️ Distraction Removal</h3>
+<p>Focus timer built around short, structured study sessions.</p>
+<p><code>Node.js · HTML · JavaScript</code></p>
+<a href="https://distraction-removal.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge" alt="Distraction Removal live demo" /></a> <a href="https://github.com/Atharv-mu/Distraction-removal"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Distraction Removal code" /></a>
+</td>
+</tr>
+</table>
 
 ---
 
-## `In [4]:` What do I build with?
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -62,7 +85,7 @@ flowchart LR
 
 ---
 
-## `In [5]:` How active am I?
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -75,8 +98,6 @@ flowchart LR
 
 <div align="center">
 
-## `Out[∞]:`
-
 ### 💡 Learning, Building, Experimenting, and Growing
 
 **Have a problem worth solving? [Let's talk](mailto:atharvholkar78@gmail.com).**
@@ -84,3 +105,5 @@ flowchart LR
 <img src="https://komarev.com/ghpvc/?username=Atharv-mu&label=Profile%20Views&color=00C853&style=flat-square" alt="Profile views" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:0D1117&height=110&section=footer" alt="" width="100%" />
