@@ -81,13 +81,3 @@
 ### Learning, Building, Experimenting, and Growing
 
 **Have a problem worth solving? [Let's talk](mailto:atharvholkar78@gmail.com).**
-
-<a href="https://atharv-mu.github.io/Portfolio/"><img src="./portfolio.svg" width="100%" alt="Portfolio" /></a>
-
-<a href="mailto:atharvholkar78@gmail.com"><img src="./email.svg" width="32%" alt="Email" /></a>
-<a href="https://x.com/Atharvholkar78"><img src="./x.svg" width="32%" alt="X" /></a>
-<a href="https://github.com/Atharv-mu"><img src="./github.svg" width="32%" alt="GitHub" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=Atharv-mu&label=Profile%20Views&color=06B6D4&style=flat-square" alt="Profile views" />
-
-</div>
