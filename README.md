@@ -2,9 +2,11 @@
 
 <img src="./bento.svg" alt="Atharv Holkar, Aspiring Data Scientist from Indore. Learning Python, Data Analytics and Machine Learning. Open to collaborations and hackathons." width="100%" />
 
-<a href="https://atharv-mu.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&labelColor=0D1117&logo=googlechrome&logoColor=39FF14" alt="Portfolio" /></a>
-<a href="mailto:atharvholkar78@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=39FF14" alt="Email" /></a>
-<a href="https://x.com/Atharvholkar78"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&labelColor=0D1117&logo=x&logoColor=39FF14" alt="X" /></a>
+<a href="https://atharv-mu.github.io/Portfolio/"><img src="./portfolio.svg" width="100%" alt="Portfolio" /></a>
+
+<a href="mailto:atharvholkar78@gmail.com"><img src="./email.svg" width="32%" alt="Email" /></a>
+<a href="https://x.com/Atharvholkar78"><img src="./x.svg" width="32%" alt="X" /></a>
+<a href="https://github.com/Atharv-mu"><img src="./github.svg" width="32%" alt="GitHub" /></a>
 
 </div>
 
@@ -89,5 +91,3 @@
 <img src="https://komarev.com/ghpvc/?username=Atharv-mu&label=Profile%20Views&color=06B6D4&style=flat-square" alt="Profile views" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:161B22&height=110&section=footer" alt="" width="100%" />
