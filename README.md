@@ -6,7 +6,7 @@
 
 **Aspiring Data Scientist · Frontend Developer · Indore, India**
 
-Turning data and code into solutions for real-world problems.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00C853&center=true&vCenter=true&width=520&lines=import+curiosity;Learning+from+data...;Building+for+real-world+problems" alt="Import curiosity. Learning from data. Building for real-world problems." />
 
 <a href="https://atharv-mu.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:atharvholkar78@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -16,17 +16,30 @@ Turning data and code into solutions for real-world problems.
 
 ---
 
-## 🚀 About Me
+## `In [1]:` Who am I?
 
-I'm interested in **Data Science, Data Analytics, Machine Learning, and AI**, and I learn best by building. I also develop web apps with **React, JavaScript, HTML, and CSS**, work with backend technologies, and deploy on **Netlify** and **Render**.
+```python
+atharv = {
+    "role":      "Aspiring Data Scientist",
+    "base":      "Indore, India",
+    "interests": ["Data Science", "Data Analytics", "Machine Learning", "AI"],
+    "builds":    ["React", "JavaScript", "HTML", "CSS"],
+    "learning":  ["Python", "Data Analytics", "Machine Learning"],
+    "open_to":   ["Collaborations", "Hackathons", "Development opportunities"],
+}
+```
 
-- 🌱 **Learning:** Python, data analytics, and machine learning
-- 🎯 **Goal:** Build intelligent, data-driven applications as a Data Scientist
-- 🤝 **Open to:** Collaborations, hackathons, and development opportunities
+## `In [2]:` How do I work?
+
+```mermaid
+flowchart LR
+    A[🔍 Spot a real problem] --> B[📊 Understand it] --> C[🛠️ Build] --> D[🚀 Deploy] --> E[🔁 Learn and improve]
+    E --> A
+```
 
 ---
 
-## 💻 Featured Projects
+## `In [3]:` What have I built?
 
 | Project | What it does | Built with | Links |
 |---|---|---|---|
@@ -39,7 +52,7 @@ I'm interested in **Data Science, Data Analytics, Machine Learning, and AI**, an
 
 ---
 
-## 🛠️ Tech Stack
+## `In [4]:` What do I build with?
 
 <div align="center">
 
@@ -49,7 +62,7 @@ I'm interested in **Data Science, Data Analytics, Machine Learning, and AI**, an
 
 ---
 
-## 📊 GitHub Activity
+## `In [5]:` How active am I?
 
 <div align="center">
 
@@ -62,7 +75,11 @@ I'm interested in **Data Science, Data Analytics, Machine Learning, and AI**, an
 
 <div align="center">
 
+## `Out[∞]:`
+
 ### 💡 Learning, Building, Experimenting, and Growing
+
+**Have a problem worth solving? [Let's talk](mailto:atharvholkar78@gmail.com).**
 
 <img src="https://komarev.com/ghpvc/?username=Atharv-mu&label=Profile%20Views&color=00C853&style=flat-square" alt="Profile views" />
 
