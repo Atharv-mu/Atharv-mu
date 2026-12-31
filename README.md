@@ -1,3 +1,6 @@
+
+# 👋 Hi, I'm Atharv Holkar
+
 <div align="center">
 
 <img src="./github-banner.svg" alt="Aspiring Data Scientist - Atharv Holkar" width="100%" />
@@ -9,8 +12,6 @@
 <img src="https://img.shields.io/badge/Open_for_Collaboration-Yes-blue?style=flat-square" alt="Open for Collaboration" />
 
 </div>
-
-# 👋 Hi, I'm Atharv Holkar
 
 ## 🚀 About Me
 
@@ -55,15 +56,6 @@ Apart from traditional development, I've also explored **Vibe Coding**, using AI
 I've built **2 projects using the Vibe Coding approach**, experimenting with rapid prototyping, UI/UX design, AI-powered workflows, and creative problem-solving.
 
 <div align="center">
-
-<table>
-<tr>
-<td width="40%" align="center">
-
-<img src="./vibe-project-1.png" alt="Vibe Coding Project 1" width="100%" />
-
-</td>
-<td width="60%" align="left">
 
 
 ## 🛠️ Tech Stack & Tools
