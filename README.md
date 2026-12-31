@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm Atharv Holkar
 
 <div align="center">
@@ -23,14 +22,11 @@ I enjoy working with data, identifying patterns, understanding trends, and explo
 
 Alongside my interest in Data Science, I have experience in frontend development using **React 18, HTML, CSS, and JavaScript**. I'm also familiar with backend technologies and deploying web applications using platforms like **Netlify and Render**.
 
-I have also explored **Vibe Coding**, where I experimented with AI-assisted development to turn ideas into functional applications. Through this approach, I have built **2 Vibe Coding projects**, gaining experience in rapid prototyping, creative problem-solving, and bringing concepts to life with the help of AI tools.
-
 I believe that learning by building is one of the best ways to grow. My goal is to combine analytical thinking, programming knowledge, and AI-powered development to create impactful solutions.
 
 - 🔭 Currently exploring Data Science and AI.
 - 🌱 Learning more about Python, Data Analytics, and Machine Learning.
 - 💻 Building projects to strengthen my development and problem-solving skills.
-- 🤖 Exploring AI-assisted and Vibe Coding workflows.
 - 🤝 Open to collaboration, hackathons, and exciting development opportunities.
 - 🎯 Goal: Grow as a Data Scientist and build intelligent, data-driven applications.
 
@@ -48,15 +44,6 @@ I believe that learning by building is one of the best ways to grow. My goal is 
 | **Distraction Removal** | A focus timer application designed around short, structured study sessions to encourage better concentration. | Node.js, HTML, JavaScript | [Live](https://distraction-removal.onrender.com/) · [GitHub](https://github.com/Atharv-mu/Distraction-removal) |
 
 ---
-
-## 🤖 Vibe Coding Projects
-
-Apart from traditional development, I've also explored **Vibe Coding**, using AI-assisted development to transform creative ideas into functional applications.
-
-I've built **2 projects using the Vibe Coding approach**, experimenting with rapid prototyping, UI/UX design, AI-powered workflows, and creative problem-solving.
-
-<div align="center">
-
 
 ## 🛠️ Tech Stack & Tools
 
@@ -90,7 +77,6 @@ I've built **2 projects using the Vibe Coding approach**, experimenting with rap
 - Data Analytics
 - Machine Learning
 - Artificial Intelligence
-- AI-Assisted Development
 - Problem Solving
 
 ---
@@ -111,7 +97,7 @@ I've built **2 projects using the Vibe Coding approach**, experimenting with rap
 
 I believe every project is an opportunity to learn something new.
 
-From building frontend applications and full-stack projects to exploring AI-assisted development and Data Science, I enjoy challenging myself with new technologies and ideas.
+From building frontend applications and full-stack projects to exploring Artificial Intelligence and Data Science, I enjoy challenging myself with new technologies and ideas.
 
 I'm focused on:
 
@@ -155,7 +141,5 @@ My journey is all about consistent learning, experimentation, and building somet
 ### 💡 "Learning, Building, Experimenting, and Growing."
 
 <img src="https://komarev.com/ghpvc/?username=Atharv-mu&label=Profile%20Views&color=00C853&style=flat-square" alt="Profile Views" />
-
-**Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
 
 </div>
