@@ -65,48 +65,6 @@ I've built **2 projects using the Vibe Coding approach**, experimenting with rap
 </td>
 <td width="60%" align="left">
 
-### 🚀 Vibe Project 1
-
-**AI-Powered Application**
-
-A creative project developed using AI-assisted coding, focusing on turning an idea into a functional digital experience.
-
-- AI-assisted development
-- Modern UI/UX
-- Rapid prototyping
-
-[Live Demo](#) · [GitHub](#)
-
-</td>
-</tr>
-
-<tr>
-<td width="40%" align="center">
-
-<img src="./vibe-project-2.png" alt="Vibe Coding Project 2" width="100%" />
-
-</td>
-<td width="60%" align="left">
-
-### 💡 Vibe Project 2
-
-**Innovative Web Application**
-
-Another experimental project where I explored AI-powered development and transformed concepts into a working web application.
-
-- AI-powered workflows
-- Creative problem-solving
-- Application development
-
-[Live Demo](#) · [GitHub](#)
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
 
 ## 🛠️ Tech Stack & Tools
 
